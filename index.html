@@ -108,6 +108,42 @@
     .gpu-testing button { background: #22d3ee; border-color: rgba(34, 211, 238, 0.3); color: #111; }
     .gpu-testing button:hover { box-shadow: 0 0 16px rgba(34, 211, 238, 0.7), 0 3px 10px rgba(0,0,0,0.4); border-color: #22d3ee; }
     .gpu-reminder { grid-column: 1 / -1; color: #e6e6e6; font-size: 0.9em; }
+    .game-dropdown[open] { grid-column: 1 / -1; }
+    .game-dropdown summary {
+      padding: 8px 10px;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 8px;
+      background: #34d399;
+      color: #111;
+      cursor: pointer;
+      font-size: 0.95em;
+      font-weight: 600;
+      list-style: none;
+      text-align: center;
+    }
+    .game-dropdown summary::-webkit-details-marker { display: none; }
+    .game-dropdown summary::after { content: "+"; float: right; }
+    .game-dropdown[open] summary::after { content: "-"; }
+    .game-dropdown summary {
+      padding: 6px 8px;
+      font-size: 0.85em;
+    }
+    .game-dropdown-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 6px;
+      padding-top: 6px;
+    }
+    .game-dropdown-links a {
+      padding: 5px 7px;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 6px;
+      background: #2b2b2b;
+      color: #34d399;
+      font-size: 0.8em;
+      line-height: 1.3;
+      text-align: center;
+    }
   </style>
 </head>
 
@@ -166,7 +202,6 @@
       <button onclick="window.location.href='https://famelack.com/'">Famelack.com</button>
       <button onclick="window.location.href='https://channelsurfer.tv'">ChannelSurfer.tv</button>
       <button onclick="window.location.href='https://tubitv.com/'">TubiTV.com</button>
-      <button onclick="window.location.href='https://channelsurfer.tv'">ChannelSurfer.tv</button>
       <button onclick="window.location.href='https://worldmonitor.app'">WorldMonitor.app</button>
       <button onclick="window.location.href='https://retrocrush.tv'">Classic Anime</button>
     </div>
@@ -182,6 +217,23 @@
       <button onclick="window.location.href='https://classicreload.com/'">ClassicReload.com</button>
       <button onclick="window.location.href='https://www.myabandonware.com/'">My Abandonware</button>
       <button onclick="window.location.href='https://archive.org/details/softwarelibrary_msdos_games'">Internet Archive DOS</button>
+      <details class="game-dropdown">
+        <summary>Need for Speed</summary>
+        <div class="game-dropdown-links">
+          <a href="https://nfs2se.xyz" target="_blank" rel="noopener noreferrer">1997 - Need for Speed II SE</a>
+          <a href="https://nfs3.xyz" target="_blank" rel="noopener noreferrer">1998 - Need for Speed III Hot Pursuit</a>
+          <a href="https://nfs4.xyz" target="_blank" rel="noopener noreferrer">1999 - Need for Speed High Stakes</a>
+          <a href="https://nfspu.online" target="_blank" rel="noopener noreferrer">2000 - Need for Speed Porsche Unleashed</a>
+          <a href="https://nfspu.com" target="_blank" rel="noopener noreferrer">2000 - Need for Speed Porsche Unleashed (Alt.)</a>
+          <a href="https://nfshp2.fyi" target="_blank" rel="noopener noreferrer">2002 - Need for Speed Hot Pursuit 2</a>
+          <a href="https://nfsu.lol" target="_blank" rel="noopener noreferrer">2003 - Need for Speed Underground</a>
+          <a href="https://nfsu.yurasm.com" target="_blank" rel="noopener noreferrer">2003 - Need for Speed Underground (Alt.)</a>
+          <a href="https://nfsu2.xyz" target="_blank" rel="noopener noreferrer">2004 - Need for Speed Underground 2</a>
+          <a href="https://nfsu2mod.xyz" target="_blank" rel="noopener noreferrer">2004 - Need for Speed Underground 2 (Modded)</a>
+          <a href="https://web.nfsmwo.com" target="_blank" rel="noopener noreferrer">2005 - Need for Speed Most Wanted</a>
+          <a href="https://nfscrb.xyz" target="_blank" rel="noopener noreferrer">2006 - Need for Speed Carbon</a>
+        </div>
+      </details>
     </div>
   </section>
 
